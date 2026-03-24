@@ -30,8 +30,8 @@ export default function Hero() {
           </div>
 
           <div className="space-y-4 animate-in fade-in slide-in-from-bottom-8 duration-1000 delay-300">
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white text-xs md:text-sm font-bold tracking-[0.1em] uppercase">
-              קוסמטיקאית מוסמכת | טיפולי פנים בהתאמה אישית, ליווי תהליכי לאקנה
+            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white text-xs md:text-sm font-bold tracking-[0.2em] uppercase">
+              קוסמטיקאית מוסמכת
             </div>
 
             <h1 className="text-4xl md:text-7xl font-serif font-bold tracking-tight leading-tight drop-shadow-2xl">
