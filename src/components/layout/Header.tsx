@@ -42,8 +42,8 @@ export default function Header() {
               <span className={`text-xl md:text-2xl font-serif font-bold tracking-tighter leading-tight ${scrolled ? "text-primary" : "text-white"}`}>
                 YUVAL HIGRI
               </span>
-              <span className={`text-[10px] md:text-[12px] tracking-[0.05em] font-serif font-medium uppercase ${scrolled ? "text-muted-foreground" : "text-white/90"}`}>
-                קוסמטיקאית מוסמכת | טיפולי פנים בהתאמה אישית, ליווי תהליכי לאקנה
+              <span className={`text-[10px] md:text-[12px] tracking-[0.2em] font-serif font-medium uppercase ${scrolled ? "text-muted-foreground" : "text-white/90"}`}>
+                קוסמטיקאית מוסמכת
               </span>
             </div>
           </Link>

@@ -16,8 +16,8 @@ export default function Footer() {
                 <span className="text-2xl font-serif font-bold tracking-tighter text-white leading-tight">
                   YUVAL HIGRI
                 </span>
-                <span className="text-[11px] tracking-[0.15em] font-serif text-white/60 uppercase">
-                   קוסמטיקאית מוסמכת | טיפולי פנים בהתאמה אישית, ליווי תהליכי לאקנה
+                <span className="text-[11px] tracking-[0.25em] font-serif text-white/60 uppercase">
+                   קוסמטיקאית מוסמכת
                 </span>
               </div>
             </Link>
